@@ -46,11 +46,11 @@ Full-stack software engineer who builds the systems that sit between a business'
 
 **Languages**<br>
 <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" title="TypeScript" /></a>
-<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript" /></a>
+<a href="https://www.javascript.com/"><img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript" /></a>
 <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" title="Python" /></a>
 <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" title="C#" /></a>
-<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" title="HTML" /></a>
-<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" title="CSS" /></a>
+<a href="https://html.spec.whatwg.org/"><img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" title="HTML" /></a>
+<a href="https://www.w3.org/Style/CSS/"><img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" title="CSS" /></a>
 
 **Frontend**<br>
 <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React" /></a>

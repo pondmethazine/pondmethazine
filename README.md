@@ -113,7 +113,9 @@ Full-stack software engineer who builds the systems that sit between a business'
 
 <div align="center">
 
-<a href="https://open.spotify.com/user/31vfntovt7khhgb7t4gnh7s5mczi"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vfntovt7khhgb7t4gnh7s5mczi&amp;cover_image=true&amp;theme=default&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;bar_color=F59E0B&amp;bar_color_cover=false&amp;profanity=false&amp;hide_remaster=false" alt="Currently listening on Spotify" /></a>
+<a href="https://data-card-for-spotify.herokuapp.com/card?user_id=31vfntovt7khhgb7t4gnh7s5mczi">
+  <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=31vfntovt7khhgb7t4gnh7s5mczi" alt="Spotify: now playing, recently played, top tracks and artists" />
+</a>
 
 </div>
 

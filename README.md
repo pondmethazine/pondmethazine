@@ -4,6 +4,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/crying-smiley-dark.svg" />
   <img src="assets/crying-smiley.svg" alt="crying smiley" width="150" />
 </picture>
+<br>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Punnawich+(Pond);Full-stack+Software+Engineer;AI+document+automation+%C2%B7+ERP+%C2%B7+Cloud;ponisalwayshappy" alt="Hi, I'm Punnawich (Pond)" />
 

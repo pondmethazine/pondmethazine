@@ -108,9 +108,9 @@ Full-stack software engineer who builds the systems that sit between a business'
 <div align="center">
 
 <!-- TODO[human]: connect Spotify, then replace this badge with the live card:
-     1. open https://spotify-github-profile.kittinan.vercel.app/api/login and log in with Spotify
+     1. open https://spotify-github-profile.kittinanx.com/api/login and log in with Spotify
      2. copy the uid it gives you
-     3. use: <img src="https://spotify-github-profile.kittinan.vercel.app/api/view?uid=YOUR_UID&cover_image=true&theme=natemoo-re&show_offline=false&background_color=0d1117&interchange=false&bar_color=F59E0B&bar_color_cover=false" /> -->
+     3. use: <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=natemoo-re&show_offline=false&background_color=0d1117&interchange=false&bar_color=F59E0B&bar_color_cover=false" /> -->
 <a href="https://open.spotify.com/"><img src="https://img.shields.io/badge/Spotify-Now%20playing%20soon-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
 
 </div>
